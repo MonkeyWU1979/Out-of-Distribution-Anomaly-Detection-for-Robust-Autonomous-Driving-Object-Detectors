@@ -48,9 +48,12 @@ def main():
     args = parse_args()
     from mmengine.config import Config
     from mmengine.dataset import pseudo_collate
+    from mmengine.registry import init_default_scope
     from mmdet.apis import init_detector
     from mmdet.registry import DATASETS
 
+    # Register mmdet transforms (PackDetInputs etc.) in the default scope.
+    init_default_scope("mmdet")
     cfg = Config.fromfile(args.config)
 
     # Build the test dataset with user-specified annotations / image root.
