@@ -17,6 +17,7 @@ _base_ = ["mmdet::faster_rcnn/faster-rcnn_r50_fpn_1x_coco.py"]
 from mmengine.config import Config as _Config
 _shared = _Config.fromfile("configs/_base_/nuscenes_dataset.py")
 globals().update(dict(_shared))
+del _Config, _shared  # keep helper objects out of the dumped config
 
 model = dict(
     data_preprocessor=dict(pad_size_divisor=32),

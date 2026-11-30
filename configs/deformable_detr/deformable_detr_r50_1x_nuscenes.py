@@ -17,6 +17,7 @@ _base_ = ["mmdet::deformable_detr/deformable-detr-refine_r50_16xb2-50e_coco.py"]
 from mmengine.config import Config as _Config
 _shared = _Config.fromfile("configs/_base_/nuscenes_dataset.py")
 globals().update(dict(_shared))
+del _Config, _shared  # keep helper objects out of the dumped config
 
 model = dict(
     data_preprocessor=dict(pad_size_divisor=32),
