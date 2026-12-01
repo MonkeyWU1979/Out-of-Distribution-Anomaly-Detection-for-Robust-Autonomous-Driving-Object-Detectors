@@ -190,3 +190,57 @@ Date: 2026-12-01 | Config: `configs/faster_rcnn/faster_rcnn_r50_fpn_1x_nuscenes_
 - Reports: `work_dirs/results/frcnn_aug_nusc_perclass/`, `work_dirs/results/frcnn_aug_nusc_global/`
 - Features: `work_dirs/features/frcnn_aug_nusc_*.npz`; OOD models: `work_dirs/ood/frcnn_aug_nusc_*.npz`
 - Corner-case report updated to include the aug run: `work_dirs/results/corner_cases/`
+
+---
+
+## EXP-005 (E6) — Diagonal covariance ablation [COMPLETE]
+Date: 2026-12-01 | CPU-only, reuses EXP-001/002/004 features | Same 486 ID / 110 OOD protocol
+
+Question: how much does the full covariance structure matter? Diagonal mode
+keeps per-class means and per-dimension variances but drops all cross-channel
+correlations (with the same shrinkage estimator).
+
+### Results (all three trained detectors)
+| Detector | Covariance | AU-ROC | AU-PR | Agent FNR @5% FPR | Driver FNR @1% FPR |
+|----------|------------|--------|-------|-------------------|--------------------|
+| FRCNN | per_class (full) | **0.976** | 0.943 | 11.8% | 15.5% |
+| FRCNN | diagonal | 0.860 | 0.619 | 60.0% | 84.5% |
+| DETR | global (full) | **0.973** | 0.909 | 11.8% | 30.0% |
+| DETR | diagonal | 0.886 | 0.710 | 45.5% | 67.3% |
+| FRCNN + aug | per_class (full) | **0.970** | 0.940 | 11.8% | 14.5% |
+| FRCNN + aug | diagonal | 0.850 | 0.560 | 70.9% | 88.2% |
+
+### Findings
+1. **Full covariance is essential — the largest effect in the whole ablation
+   matrix.** Dropping cross-channel correlations costs ~0.11 AU-ROC and pushes
+   the driver missed-hazard rate from 15.5% to 84.5% (FRCNN). Unlike the
+   architecture / augmentation deltas (noise-level), this gap is decisive and
+   consistent across all three detectors.
+2. Interpretation: OOD novelty in neck features lives largely in the
+   *correlation pattern* across channels, not in marginal variances. A diagonal
+   Gaussian treats correlated ID feature directions as independent, inflating
+   ID likelihood tails and swallowing the anomaly signal.
+3. Under diagonal, DETR scores higher than FRCNN (0.886 vs 0.860) — the
+   architecture ranking flips again, reinforcing that covariance modelling
+   interacts with the backbone's feature geometry (EXP-002 finding 3).
+4. Practical implication for the thesis: the shrinkage-regularised FULL
+   covariance (per-class for CNNs) is not a minor refinement but a necessary
+   component; diagonal is not a viable cheap approximation at 256-d.
+
+### Artifacts
+- OOD models: `work_dirs/ood/{frcnn,detr,frcnn_aug}_nusc_diagonal.npz`
+- Reports: `work_dirs/results/{frcnn,detr,frcnn_aug}_nusc_diagonal/`
+
+---
+
+## Status: planned experiment matrix COMPLETE (E1–E6)
+- RQ1: hybrid backbone improves ID mAP (+0.017) but not OOD robustness; driver
+  tail FNR is the discriminating metric (15.5% vs 30.0%).
+- RQ2: photometric augmentation — neutral on mini (within noise).
+- Covariance ablation: per_class > global for CNNs (replicated under aug);
+  global > per_class for DETR; diagonal collapses everywhere (decisive).
+- Corner cases: aggregate FPR targets hide subset inflation (driver 2.7% on
+  fully-visible scenes); official mini_val has no night/wet scenes.
+- Remaining optional work: multi-seed variance bounds, full v1.0-trainval split,
+  geometric/mosaic augmentation follow-up, update progress-report slides with
+  real numbers.
