@@ -34,3 +34,159 @@ Thresholds calibrated on 486 nuScenes val images (agent target FPR 5%, driver 1%
 - E3/E4: repeat with Deformable DETR (hybrid backbone) — core RQ1 comparison
 - Weather / occlusion subsets from nuScenes for per-corner-case breakdown
 - E5: data augmentation ablation (RQ2)
+
+---
+
+## EXP-002 — Deformable DETR (hybrid backbone) + RQ1 head-to-head
+Date: 2026-12-01 | Detector: Deformable DETR (R50 + transformer encoder/decoder) | Feature: last neck level, GAP (256-d), same rule as EXP-001
+
+### Detector fine-tuning
+- Data / schedule identical to EXP-001: nuScenes v1.0-mini, 12 epochs, batch 2; AdamW LR 1e-4 (auto LR scaling disabled — designed for SGD)
+- Best checkpoint: epoch 4 (val mAP **0.253**, mAP@0.5 0.504); overfits afterwards like FRCNN (mini dataset)
+- Training cost: ~80 min on RTX 4060 Laptop 8GB, peak VRAM ~7.6/8.0 GB, no OOM
+
+### OOD results on RoadAnomaly21 (same 486 ID / 110 OOD protocol)
+| Setup | Covariance | AU-ROC | AU-PR | Agent FPR / FNR | Driver FPR / FNR |
+|-------|------------|--------|-------|-----------------|------------------|
+| Deformable DETR | per_class | 0.971 | 0.904 | 5.1% / 13.6% | 1.0% / **34.5%** |
+| Deformable DETR | global | 0.973 | 0.909 | 5.1% / 11.8% | 1.0% / **30.0%** |
+
+### RQ1 head-to-head (best mode per detector)
+| Metric | Faster R-CNN (per_class) | Deformable DETR (global) |
+|--------|--------------------------|--------------------------|
+| ID detection mAP / mAP@0.5 | 0.236 / 0.498 | **0.253 / 0.504** |
+| OOD AU-ROC | **0.976** | 0.973 |
+| OOD AU-PR | **0.943** | 0.909 |
+| Agent FNR @5% FPR | **11.8%** | 11.8% (per_class 13.6%) |
+| Driver FNR @1% FPR | **15.5%** | 30.0% |
+
+### Findings
+1. **RQ1 (provisional answer): the hybrid backbone improves in-distribution detection
+   (+0.017 mAP) but does NOT improve OOD robustness.** FRCNN per_class wins on AU-ROC,
+   AU-PR and especially the strict driver operating point (FNR 15.5% vs 30.0% at 1% FPR).
+2. **Tail separation matters more than AU-ROC for safety.** The AU-ROC gap is small
+   (0.003), yet at the driver's 1% FPR threshold DETR misses twice as many novel
+   obstacles — the ID/OOD score distributions overlap more in the tail.
+3. **Covariance-mode preference flips across architectures**: per_class > global for
+   FRCNN (0.976 vs 0.969), but global > per_class for DETR (0.973 vs 0.971). The
+   per-class refinement is not universally beneficial; it interacts with how the
+   backbone organises its feature space.
+4. Caveats: nuScenes **mini** (single split), one seed, one OOD benchmark. Differences
+   of ~0.005 AU-ROC are within plausible run-to-run noise; the driver-FNR gap (15.5%
+   vs 30%) is the more robust signal. Full v1.0-trainval + multiple seeds needed
+   before final claims.
+
+### Artifacts
+- Checkpoint: `work_dirs/deformable_detr_r50_nuscenes/best_coco_bbox_mAP_epoch_4.pth`
+- Reports: `work_dirs/results/detr_nusc_perclass/`, `work_dirs/results/detr_nusc_global/`
+- Features: `work_dirs/features/detr_nusc_*.npz`; OOD models: `work_dirs/ood/detr_nusc_*.npz`
+
+### Next
+- Weather / occlusion subsets from nuScenes val for per-corner-case breakdown (both detectors)
+- E5: data augmentation ablation (RQ2)
+- Optional: multi-seed repeat to bound run-to-run variance
+
+---
+
+## EXP-003 — Corner-case breakdown (occlusion / lighting) of the ID side
+Date: 2026-12-01 | Tool: `tools/analyze_corner_cases.py` | CPU-only, reuses EXP-001/002 scores
+
+### Protocol
+- Tags per val image from nuScenes metadata: scene description (night / rain) and
+  per-box `visibility_token` (occluded = any box with visibility <= 60%).
+- Metric: false-alarm rate (FPR) at the ALREADY-CALIBRATED agent (5%) / driver (1%)
+  thresholds, per condition subset. Tests whether aggregate targets hide
+  condition-specific failure — the per-scene analysis motivated in the proposal.
+
+### Dataset limitation (important, honest reporting)
+The **official nuScenes mini_val split contains only 2 scenes (0103, 0916), both
+day/dry**. All 3 night scenes (1077, 1094, 1100; one "after rain") are in
+mini_train. A clean held-out night/wet evaluation is therefore impossible on
+mini without leaking training scenes into val. This motivates the full
+v1.0-trainval split for final experiments.
+
+### Occlusion breakdown on val (held-out, clean)
+486 val images = 75 fully-visible + 393 with >=1 occluded box + 18 no-box images.
+
+| Run | Visible n=75: FPR agent / driver | Occluded n=393: FPR agent / driver |
+|-----|----------------------------------|-------------------------------------|
+| FRCNN per_class | 9.3% / 2.7% | 4.1% / 0.8% |
+| FRCNN global | 8.0% / 2.7% | 4.3% / 0.8% |
+| DETR per_class | 9.3% / 2.7% | 2.3% / 0.0% |
+| DETR global | 9.3% / 2.7% | 2.8% / 0.0% |
+
+Findings:
+1. **Aggregate targets hide subset variation**: the driver pathway's nominal 1%
+   FPR is actually 2.7% on fully-visible scenes for ALL four runs — supporting
+   the proposal's argument for per-scene reporting over aggregate metrics.
+2. Counter-intuitively, fully-visible scenes false-alarm MORE than occluded ones.
+   Caveat: n=75 is small (7 images over threshold vs ~4 expected); do not
+   over-interpret. Occluded scenes are the majority of mini val (urban clutter).
+3. DETR's occluded-subset FPR is lower than FRCNN's (2.3-2.8% vs 4.1-4.3% agent),
+   consistent with its tighter ID score distribution — but recall EXP-002: that
+   same tightness costs it OOD tail separation (driver FNR 30% vs 15.5%).
+
+### Night diagnostic on TRAIN images (in-sample, NOT a headline result)
+Night train scenes (726 imgs) scored with the fitted models; day = 1212 imgs.
+Caveat: Gaussians were fit on these same images, so absolute FPR is optimistic;
+only the relative day-vs-night shift is informative.
+
+| Run | Day mean score | Night mean score | Night FPR agent / driver |
+|-----|----------------|------------------|--------------------------|
+| FRCNN per_class | 7.86 | 7.81 | 0.0% / 0.0% |
+| FRCNN global | 8.39 | 7.26 | 0.0% / 0.0% |
+| DETR per_class | 13.12 | 14.24 | 1.9% / 0.3% |
+| DETR global | 12.43 | 12.24 | 0.0% / 0.0% |
+
+No substantial night false-alarm inflation for either architecture on mini's
+night scenes; DETR per_class shows a slight upward shift. Proper held-out night
+evaluation requires the full split.
+
+### Artifacts
+- `work_dirs/results/corner_cases/` — val_subsets.json, corner_case_report.json/csv,
+  train_night_diagnostic.json
+- Tool: `tools/analyze_corner_cases.py` (generic, reusable for full split)
+
+---
+
+## EXP-004 (E5, RQ2) — Photometric augmentation ablation [COMPLETE]
+Date: 2026-12-01 | Config: `configs/faster_rcnn/faster_rcnn_r50_fpn_1x_nuscenes_aug.py`
+
+- Single variable vs EXP-001: adds `PhotoMetricDistortion` (brightness 32,
+  contrast 0.5-1.5, saturation 0.5-1.5, hue 18) to the shared train pipeline.
+  Everything else identical (data, schedule, LR policy, COCO init).
+- Training: 12 epochs, ~72 min, VRAM ~4.5 GB. Best checkpoint: epoch 9
+  (val mAP 0.235, mAP@0.5 0.478) — ID detection on par with baseline (0.236 / 0.498).
+- Config pitfall fixed: a partial `train_dataloader = dict(dataset=dict(pipeline=...))`
+  assignment merges back into the COCO base dataloader (silently trains on COCO);
+  must mutate the shared dict in place: `train_dataloader["dataset"]["pipeline"] = ...`.
+
+### OOD results on RoadAnomaly21 (same protocol)
+| Setup | Covariance | AU-ROC | AU-PR | Agent FPR / FNR | Driver FPR / FNR |
+|-------|------------|--------|-------|-----------------|------------------|
+| FRCNN + photometric aug | per_class | 0.970 | 0.940 | 5.1% / 11.8% | 1.0% / **14.5%** |
+| FRCNN + photometric aug | global | 0.956 | 0.922 | 5.1% / 13.6% | 1.0% / 15.5% |
+| FRCNN baseline (EXP-001) | per_class | **0.976** | **0.943** | 5.1% / 11.8% | 1.0% / 15.5% |
+| FRCNN baseline (EXP-001) | global | 0.969 | 0.934 | 5.1% / 12.7% | 1.0% / 16.4% |
+
+### Findings (RQ2, provisional)
+1. **Photometric augmentation does NOT clearly improve OOD robustness on mini.**
+   AU-ROC slightly decreases (per_class 0.970 vs 0.976; global 0.956 vs 0.969);
+   driver FNR improves by exactly one image (14.5% vs 15.5% of 110). Both deltas
+   are within single-seed / small-OOD-set noise. Honest verdict: no significant
+   benefit, no significant harm.
+2. **The per_class > global pattern replicates under augmentation** (0.970 vs
+   0.956, gap 0.014 — wider than the baseline's 0.007), strengthening the
+   per-class covariance refinement as the more robust design choice for CNNs.
+3. Corner-case profile unchanged: the aug model shows the same visible-subset
+   driver FPR inflation (2.7% vs nominal 1%) as all other runs — augmentation
+   does not fix the condition-specific false-alarm concentration.
+4. Caveats: mini split, one seed, 110 OOD images. A negative/neutral ablation is
+   still a valid empirical contribution; stronger or geometric augmentations
+   (e.g. multi-scale, mosaic) and the full split are natural follow-ups.
+
+### Artifacts
+- Checkpoint: `work_dirs/frcnn_r50_nuscenes_aug/best_coco_bbox_mAP_epoch_9.pth`
+- Reports: `work_dirs/results/frcnn_aug_nusc_perclass/`, `work_dirs/results/frcnn_aug_nusc_global/`
+- Features: `work_dirs/features/frcnn_aug_nusc_*.npz`; OOD models: `work_dirs/ood/frcnn_aug_nusc_*.npz`
+- Corner-case report updated to include the aug run: `work_dirs/results/corner_cases/`
