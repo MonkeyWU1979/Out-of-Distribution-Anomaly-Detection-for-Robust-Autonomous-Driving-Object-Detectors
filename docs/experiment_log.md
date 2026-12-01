@@ -233,14 +233,63 @@ correlations (with the same shrinkage estimator).
 
 ---
 
-## Status: planned experiment matrix COMPLETE (E1–E6)
-- RQ1: hybrid backbone improves ID mAP (+0.017) but not OOD robustness; driver
-  tail FNR is the discriminating metric (15.5% vs 30.0%).
-- RQ2: photometric augmentation — neutral on mini (within noise).
-- Covariance ablation: per_class > global for CNNs (replicated under aug);
-  global > per_class for DETR; diagonal collapses everywhere (decisive).
+## EXP-006 — Multi-seed repeat of the FRCNN baseline (seeds 0/1/2) [COMPLETE]
+Date: 2026-12-01 | Tool: `tools/run_multiseed.py` | ~3.5 h total, sequential on RTX 4060
+
+Purpose: bound run-to-run (seed) variance so small deltas can be judged against
+noise instead of a single run. Each seed: full 12-epoch fine-tune -> best ckpt
+-> feature extraction -> per_class + global OOD fit -> RoadAnomaly evaluation.
+
+### Per-seed results (RoadAnomaly21, same protocol)
+| Seed | per_class AU-ROC | global AU-ROC | per_class driver FNR | global driver FNR |
+|------|------------------|---------------|----------------------|-------------------|
+| 0 | 0.9801 | 0.9725 | 11.8% | 13.6% |
+| 1 | 0.9861 | 0.9798 | 10.0% | 12.7% |
+| 2 | 0.9773 | 0.9680 | 12.7% | 15.5% |
+| **mean ± std** | **0.9812 ± 0.0045** | **0.9734 ± 0.0060** | **11.5% ± 1.4%** | **13.9% ± 1.4%** |
+
+AU-PR: per_class 0.957 ± 0.010; global 0.943 ± 0.011.
+
+### Significance analysis
+1. **per_class > global is statistically significant (paired by seed).**
+   Deltas +0.0075 / +0.0063 / +0.0093 (all positive); paired t-test:
+   t = 8.93, df = 2, two-sided p = 0.012 < 0.05. The per-class covariance
+   refinement is a real effect, not seed luck — the strongest formal support
+   for the proposed module so far.
+2. **RQ1 strengthened: FRCNN per_class (0.9812 ± 0.0045) vs DETR (0.973, single
+   run).** Gap 0.0082 ≈ 1.8× the FRCNN seed std, and ALL three FRCNN seeds
+   (0.9773-0.9861) exceed the DETR value. Caveat: DETR has no seed repeats, so
+   a formal two-sample test is not possible; the evidence is consistent but
+   DETR multi-seed would close the loop. The driver-FNR gap (11.5% vs 30%) is
+   ~13× the FRCNN seed std — far beyond noise, the robust headline finding.
+3. **RQ2 revised wording: augmentation shows no benefit and possibly slight
+   harm.** The single aug run (0.970) falls BELOW the entire baseline seed
+   range (0.9773-0.9861), ~2.4 seed-std under the baseline mean. Earlier
+   "neutral" wording is upgraded to "no observed benefit; point estimate
+   suggests slight degradation", still subject to multi-seed aug confirmation.
+4. Seed noise scale established for this setup: AU-ROC std ≈ 0.005, driver FNR
+   std ≈ 1.4 pp (≈ 1-2 images of 110). Any future delta smaller than ~0.01
+   AU-ROC should be treated as inconclusive without repeats.
+
+### Artifacts
+- Training: `work_dirs/frcnn_r50_nuscenes_seed{0,1,2}/`
+- Reports: `work_dirs/results/frcnn_seed{0,1,2}_{perclass,global}/`
+- Aggregate: `work_dirs/results/multiseed_frcnn_summary.json`
+- Orchestrator: `tools/run_multiseed.py` (reusable for DETR / aug repeats)
+
+---
+
+## Status: planned matrix + multi-seed baseline COMPLETE
+- **RQ1 (final wording):** the hybrid backbone improves ID detection mAP
+  (+0.017) but does NOT improve OOD robustness; FRCNN per_class beats DETR on
+  AU-ROC across all 3 seeds and on driver FNR by ~18.5 pp (11.5% vs 30%),
+  far beyond seed noise. DETR multi-seed repeat is the remaining gap.
+- **RQ2 (final wording):** photometric augmentation yields no observed OOD
+  benefit on mini; the aug run sits below the full baseline seed range.
+- **Per-class covariance refinement: paired-significant (p = 0.012).**
+- **Covariance ablation:** diagonal collapses everywhere (ΔAU-ROC ≈ -0.11,
+  decisive); full covariance is a necessary component.
 - Corner cases: aggregate FPR targets hide subset inflation (driver 2.7% on
   fully-visible scenes); official mini_val has no night/wet scenes.
-- Remaining optional work: multi-seed variance bounds, full v1.0-trainval split,
-  geometric/mosaic augmentation follow-up, update progress-report slides with
-  real numbers.
+- Remaining optional work: DETR multi-seed, aug multi-seed, full v1.0-trainval
+  split, update progress-report slides with real numbers.
