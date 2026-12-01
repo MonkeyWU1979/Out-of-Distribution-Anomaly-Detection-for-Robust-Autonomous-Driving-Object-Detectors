@@ -23,7 +23,6 @@ data/carla_generated/
 *.pt
 *.npy
 *.npz
-work_dirs/
 outputs/
 
 # Local path overrides

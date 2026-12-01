@@ -1,0 +1,272 @@
+{
+  "frcnn_nusc_perclass": {
+    "thresholds": {
+      "agent": 18.586027081635784,
+      "driver": 22.239792219087082
+    },
+    "overall": {
+      "n": 486,
+      "mean_score": 12.955780696503716,
+      "fpr_agent": 0.051440329218107,
+      "fpr_driver": 0.0102880658436214
+    },
+    "lighting": {
+      "day": {
+        "n": 486,
+        "mean_score": 12.955780696503716,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "night": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "weather": {
+      "dry": {
+        "n": 486,
+        "mean_score": 12.955780696503716,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "rain_wet": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "occlusion": {
+      "visible": {
+        "n": 75,
+        "mean_score": 13.433440779814967,
+        "fpr_agent": 0.09333333333333334,
+        "fpr_driver": 0.02666666666666667
+      },
+      "occluded": {
+        "n": 393,
+        "mean_score": 12.78472694653813,
+        "fpr_agent": 0.04071246819338423,
+        "fpr_driver": 0.007633587786259542
+      }
+    }
+  },
+  "frcnn_nusc_global": {
+    "thresholds": {
+      "agent": 17.34673253731325,
+      "driver": 20.349019032545105
+    },
+    "overall": {
+      "n": 486,
+      "mean_score": 11.90380320120983,
+      "fpr_agent": 0.051440329218107,
+      "fpr_driver": 0.0102880658436214
+    },
+    "lighting": {
+      "day": {
+        "n": 486,
+        "mean_score": 11.90380320120983,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "night": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "weather": {
+      "dry": {
+        "n": 486,
+        "mean_score": 11.90380320120983,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "rain_wet": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "occlusion": {
+      "visible": {
+        "n": 75,
+        "mean_score": 11.865487411737341,
+        "fpr_agent": 0.08,
+        "fpr_driver": 0.02666666666666667
+      },
+      "occluded": {
+        "n": 393,
+        "mean_score": 11.859470848220276,
+        "fpr_agent": 0.043256997455470736,
+        "fpr_driver": 0.007633587786259542
+      }
+    }
+  },
+  "detr_nusc_perclass": {
+    "thresholds": {
+      "agent": 35.11050332661809,
+      "driver": 42.60121713244344
+    },
+    "overall": {
+      "n": 486,
+      "mean_score": 25.91103504876648,
+      "fpr_agent": 0.051440329218107,
+      "fpr_driver": 0.0102880658436214
+    },
+    "lighting": {
+      "day": {
+        "n": 486,
+        "mean_score": 25.91103504876648,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "night": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "weather": {
+      "dry": {
+        "n": 486,
+        "mean_score": 25.91103504876648,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "rain_wet": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "occlusion": {
+      "visible": {
+        "n": 75,
+        "mean_score": 28.299222331847048,
+        "fpr_agent": 0.09333333333333334,
+        "fpr_driver": 0.02666666666666667
+      },
+      "occluded": {
+        "n": 393,
+        "mean_score": 24.966109031854053,
+        "fpr_agent": 0.022900763358778626,
+        "fpr_driver": 0.0
+      }
+    }
+  },
+  "detr_nusc_global": {
+    "thresholds": {
+      "agent": 29.87621927943991,
+      "driver": 34.38134673023455
+    },
+    "overall": {
+      "n": 486,
+      "mean_score": 22.0273898876735,
+      "fpr_agent": 0.051440329218107,
+      "fpr_driver": 0.0102880658436214
+    },
+    "lighting": {
+      "day": {
+        "n": 486,
+        "mean_score": 22.0273898876735,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "night": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "weather": {
+      "dry": {
+        "n": 486,
+        "mean_score": 22.0273898876735,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "rain_wet": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "occlusion": {
+      "visible": {
+        "n": 75,
+        "mean_score": 23.29698066844223,
+        "fpr_agent": 0.09333333333333334,
+        "fpr_driver": 0.02666666666666667
+      },
+      "occluded": {
+        "n": 393,
+        "mean_score": 21.43421273814423,
+        "fpr_agent": 0.027989821882951654,
+        "fpr_driver": 0.0
+      }
+    }
+  },
+  "frcnn_aug_nusc_perclass": {
+    "thresholds": {
+      "agent": 18.238413108254807,
+      "driver": 20.27567517554359
+    },
+    "overall": {
+      "n": 486,
+      "mean_score": 13.163082438663691,
+      "fpr_agent": 0.051440329218107,
+      "fpr_driver": 0.0102880658436214
+    },
+    "lighting": {
+      "day": {
+        "n": 486,
+        "mean_score": 13.163082438663691,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "night": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "weather": {
+      "dry": {
+        "n": 486,
+        "mean_score": 13.163082438663691,
+        "fpr_agent": 0.051440329218107,
+        "fpr_driver": 0.0102880658436214
+      },
+      "rain_wet": {
+        "n": 0,
+        "mean_score": null,
+        "fpr_agent": null,
+        "fpr_driver": null
+      }
+    },
+    "occlusion": {
+      "visible": {
+        "n": 75,
+        "mean_score": 13.564183874631945,
+        "fpr_agent": 0.10666666666666667,
+        "fpr_driver": 0.02666666666666667
+      },
+      "occluded": {
+        "n": 393,
+        "mean_score": 13.05006936693657,
+        "fpr_agent": 0.04071246819338423,
+        "fpr_driver": 0.007633587786259542
+      }
+    }
+  }
+}

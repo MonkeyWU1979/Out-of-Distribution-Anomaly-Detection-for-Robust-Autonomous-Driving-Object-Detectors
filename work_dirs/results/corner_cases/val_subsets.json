@@ -1,0 +1,2918 @@
+{
+  "1": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "2": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "3": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "4": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "5": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "6": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "7": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "8": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "9": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "10": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "11": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "12": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "13": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "14": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "15": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "16": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "17": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "18": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "19": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "20": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "21": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "22": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "23": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "24": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "25": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "26": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "27": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "28": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "29": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "30": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "31": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "32": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "33": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "34": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "35": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "36": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "37": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "38": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "39": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "40": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "41": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "42": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "43": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "44": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "45": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "46": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "47": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "48": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "49": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "50": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "51": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "52": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "53": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "54": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "55": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "56": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "57": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "58": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "59": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "60": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "61": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "62": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "63": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "64": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "65": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "66": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "67": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "68": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "69": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "70": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "71": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "72": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "73": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "74": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "75": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "76": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "77": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "78": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "79": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "80": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "81": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "82": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "83": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "84": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "85": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "86": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "87": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "88": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "89": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "90": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "91": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "92": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "93": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "94": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "95": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "96": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "97": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "98": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "99": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "100": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "101": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "102": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "103": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "104": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "105": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "106": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "107": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "108": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "109": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "110": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "111": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "112": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "113": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "114": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "115": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "116": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "117": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "118": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "119": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "120": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "121": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "122": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "123": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "124": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "125": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "126": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "127": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "128": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "129": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "130": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "131": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "132": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "133": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "134": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "135": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "136": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "137": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "138": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "139": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "140": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "141": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "142": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "143": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "144": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "145": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "146": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "147": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "148": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "149": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "150": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "151": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "152": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "153": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "154": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "155": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "156": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "157": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "158": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "159": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "160": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "161": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "162": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "163": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "164": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "165": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "166": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "167": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "168": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "169": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "170": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "171": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "172": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "173": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "174": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "175": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "176": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "177": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "178": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "179": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "180": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "181": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "182": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "183": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "184": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "185": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "186": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "187": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "188": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "189": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "190": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "191": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "192": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "193": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "194": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "195": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "196": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "197": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "198": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "199": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "200": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "201": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "202": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "203": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "204": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "205": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "206": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "207": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "208": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "209": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "210": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "211": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "212": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "213": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "214": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "215": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "216": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "217": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "218": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "219": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "220": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "221": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "222": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "223": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "224": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "225": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "226": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "227": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "228": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "229": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "230": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "231": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "232": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "233": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "234": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "235": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "236": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "237": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "238": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "239": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "240": {
+    "scene": "scene-0103",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "241": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "242": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "243": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "244": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "245": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "246": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "247": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "248": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "249": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "250": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "251": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "252": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "253": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "254": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "255": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "256": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "257": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "258": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "259": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "260": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "261": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "262": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "263": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "264": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "265": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "266": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "267": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "268": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "269": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "270": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "271": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "272": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "273": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "274": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "275": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "276": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "277": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "278": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "279": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "280": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "281": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "282": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "283": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "284": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "285": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "286": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "287": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "288": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "289": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "290": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "291": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "292": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "293": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "294": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "295": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "296": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "297": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "298": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "299": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "300": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "301": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "302": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "303": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "304": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "305": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "306": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "307": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "308": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "309": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "310": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "311": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "312": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "313": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "314": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "315": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "316": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "317": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "318": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "319": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "320": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "321": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "322": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "323": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "324": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "325": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "326": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "327": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "328": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "329": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "330": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "331": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "332": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "333": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "334": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "335": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "336": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "337": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "338": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "339": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "340": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "341": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "342": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "343": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "344": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "345": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "346": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "347": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "348": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "349": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "350": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "351": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "352": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "353": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "354": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "355": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "356": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "357": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "358": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "359": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "360": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "361": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "362": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "363": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "364": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "365": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "366": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "367": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "368": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "369": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "370": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "371": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "372": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "373": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "374": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "375": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "376": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "377": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "378": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "379": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "380": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "381": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "382": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "383": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "384": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "385": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "386": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "387": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "388": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "389": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "390": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "391": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "392": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "393": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "394": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "395": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "396": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "397": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "398": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "399": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "400": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "401": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "402": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "403": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "404": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "405": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "406": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "407": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "408": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "409": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "410": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "411": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "412": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "413": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "414": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "415": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "416": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "417": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "418": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "419": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "420": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "421": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "422": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "423": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "424": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "425": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "426": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "427": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "428": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "429": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "430": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "431": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "432": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "433": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "434": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "435": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "436": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "437": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "438": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "439": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "440": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "441": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "442": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "443": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "444": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "445": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "446": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "447": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "448": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "449": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "450": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "451": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "452": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "453": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "454": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "455": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "456": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "457": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "458": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "459": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "460": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "461": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "462": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "463": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "464": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "465": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "466": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "467": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "468": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "469": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "470": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "471": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "472": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "473": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "474": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "475": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "visible"
+  },
+  "476": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "477": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "478": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "479": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "480": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "481": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "482": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "no_boxes"
+  },
+  "483": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "484": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "485": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  },
+  "486": {
+    "scene": "scene-0916",
+    "lighting": "day",
+    "weather": "dry",
+    "occlusion": "occluded"
+  }
+}

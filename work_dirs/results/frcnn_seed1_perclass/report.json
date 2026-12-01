@@ -1,0 +1,22 @@
+{
+  "model": "work_dirs/ood/frcnn_seed1_perclass.npz",
+  "mode": "per_class",
+  "auroc": 0.9861391694725028,
+  "aupr": 0.9681381600575704,
+  "n_id": 486,
+  "n_ood": 110,
+  "thresholds": {
+    "agent": 17.93363651714504,
+    "driver": 18.992547292459534
+  },
+  "agent": {
+    "threshold": 17.93363651714504,
+    "fpr": 0.051440329218107,
+    "fnr": 0.06363636363636363
+  },
+  "driver": {
+    "threshold": 18.992547292459534,
+    "fpr": 0.0102880658436214,
+    "fnr": 0.1
+  }
+}

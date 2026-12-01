@@ -1,0 +1,22 @@
+{
+  "model": "work_dirs/ood/frcnn_nusc_diagonal.npz",
+  "mode": "diagonal",
+  "auroc": 0.8597456041900488,
+  "aupr": 0.6192705827557415,
+  "n_id": 486,
+  "n_ood": 110,
+  "thresholds": {
+    "agent": 26.272965958913368,
+    "driver": 33.01424772203122
+  },
+  "agent": {
+    "threshold": 26.272965958913368,
+    "fpr": 0.051440329218107,
+    "fnr": 0.6
+  },
+  "driver": {
+    "threshold": 33.01424772203122,
+    "fpr": 0.0102880658436214,
+    "fnr": 0.8454545454545455
+  }
+}

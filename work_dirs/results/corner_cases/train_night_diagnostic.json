@@ -1,0 +1,58 @@
+{
+  "frcnn_perclass": {
+    "day": {
+      "n": 1212,
+      "mean": 7.86,
+      "fpr_agent": 0.015,
+      "fpr_driver": 0.002
+    },
+    "night": {
+      "n": 726,
+      "mean": 7.81,
+      "fpr_agent": 0.0,
+      "fpr_driver": 0.0
+    }
+  },
+  "frcnn_global": {
+    "day": {
+      "n": 1212,
+      "mean": 8.39,
+      "fpr_agent": 0.009,
+      "fpr_driver": 0.0
+    },
+    "night": {
+      "n": 726,
+      "mean": 7.26,
+      "fpr_agent": 0.0,
+      "fpr_driver": 0.0
+    }
+  },
+  "detr_perclass": {
+    "day": {
+      "n": 1212,
+      "mean": 13.12,
+      "fpr_agent": 0.03,
+      "fpr_driver": 0.022
+    },
+    "night": {
+      "n": 726,
+      "mean": 14.24,
+      "fpr_agent": 0.019,
+      "fpr_driver": 0.003
+    }
+  },
+  "detr_global": {
+    "day": {
+      "n": 1212,
+      "mean": 12.43,
+      "fpr_agent": 0.0,
+      "fpr_driver": 0.0
+    },
+    "night": {
+      "n": 726,
+      "mean": 12.24,
+      "fpr_agent": 0.0,
+      "fpr_driver": 0.0
+    }
+  }
+}
